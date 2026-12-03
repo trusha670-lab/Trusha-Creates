@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Trusha Creates</title>
+
+    <link rel="stylesheet" href="../CSS/style.css">
+    <script src="../JS/script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <a href="../index.html" class="logo">TRUSHA <span>CREATES.</span></a>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+
+    <nav class="nav">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" href="gallery.html">Gallery</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-heading">
+    <p class="eyebrow">A COLLECTION OF MOMENTS</p>
+    <h1>Photo <em>Gallery</em></h1>
+    <p>Choose your favourite photography category.</p>
+</section>
+
+<section class="section gallery-section">
+
+    <div class="filter-bar">
+
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="wedding">Wedding</button>
+        <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+        <button class="filter-btn" data-filter="landscape">Landscape</button>
+        <button class="filter-btn" data-filter="forest">Forest Landscape</button>
+        <button class="filter-btn" data-filter="event">Event</button>
+        <button class="filter-btn" data-filter="product">Product</button>
+        <button class="filter-btn" data-filter="street">Street</button>
+        <button class="filter-btn" data-filter="fashion">Fashion</button>
+        <button class="filter-btn" data-filter="portrait">Portrait</button>
+        <button class="filter-btn" data-filter="sports">Sports</button>
+
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+
+        <!-- Wedding -->
+        <figure class="gallery-item" data-category="wedding">
+            <img src="../ASSETS/Wedding 1.jpeg">
+            <figcaption>Wedding</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="wedding">
+            <img src="../ASSETS/Wedding 2.jpeg">
+            <figcaption>Wedding</figcaption>
+        </figure>
+
+        <!-- Wildlife -->
+        <figure class="gallery-item" data-category="wildlife">
+            <img src="../ASSETS/Wildlife.jpeg">
+            <figcaption>Wildlife</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="wildlife">
+            <img src="../ASSETS/Wildlife 2.jpeg">
+            <figcaption>Wildlife</figcaption>
+        </figure>
+
+        <!-- Landscape -->
+        <figure class="gallery-item" data-category="landscape">
+            <img src="../ASSETS/Landscape.jpeg">
+            <figcaption>Landscape</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="landscape">
+            <img src="../ASSETS/Landscape 2.jpeg">
+            <figcaption>Landscape</figcaption>
+        </figure>
+
+        <!-- Forest -->
+        <figure class="gallery-item" data-category="forest">
+            <img src="../ASSETS/Forest.jpeg">
+            <figcaption>Forest</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="forest">
+            <img src="../ASSETS/Forest 2.jpeg">
+            <figcaption>Forest</figcaption>
+        </figure>
+
+        <!-- Events -->
+        <figure class="gallery-item" data-category="event">
+            <img src="../ASSETS/Event.jpeg">
+            <figcaption>Event</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="event">
+            <img src="../ASSETS/Event 2.jpeg">
+            <figcaption>Event</figcaption>
+        </figure>
+
+        <!-- Product -->
+        <figure class="gallery-item" data-category="product">
+            <img src="../ASSETS/Product.jpeg">
+            <figcaption>Product</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="product">
+            <img src="../ASSETS/Product 2.jpeg">
+            <figcaption>Product</figcaption>
+        </figure>
+
+        <!-- Street -->
+        <figure class="gallery-item" data-category="street">
+            <img src="../ASSETS/Street.jpeg">
+            <figcaption>Street</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="street">
+            <img src="../ASSETS/Street 2.jpeg">
+            <figcaption>Street</figcaption>
+        </figure>
+
+        <!-- Fashion -->
+        <figure class="gallery-item" data-category="fashion">
+            <img src="../ASSETS/One8.jpeg">
+            <figcaption>Fashion</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="fashion">
+            <img src="../ASSETS/YSL.jpeg">
+            <figcaption>Fashion</figcaption>
+        </figure>
+
+        <!-- Portrait -->
+        <figure class="gallery-item" data-category="portrait">
+            <img src="../ASSETS/Portrait.jpeg">
+            <figcaption>Portrait</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="portrait">
+            <img src="../ASSETS/Portrait 2.jpeg">
+            <figcaption>Portrait</figcaption>
+        </figure>
+
+        <!-- Sports -->
+        <figure class="gallery-item" data-category="sports">
+            <img src="../ASSETS/VK.jpeg">
+            <figcaption>Sports</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="sports">
+            <img src="../ASSETS/Basketball.jpeg">
+            <figcaption>Sports</figcaption>
+        </figure>
+
+    </div>
+
+    <p id="noResults" class="no-results" hidden>
+        No photographs found in this category yet.
+    </p>
+
+</section>
+
+<!-- Large image preview -->
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Close">×</button>
+    <img id="lightboxImage" src="" alt="Large photograph">
+</div>
+
+<footer>
+    <h2>TRUSHA <span>CREATES.</span></h2>
+    <p>© <span class="year"></span> Trusha Creates</p>
+</footer>
+
+</body>
+</html>
